@@ -74,8 +74,7 @@ Application to manage student records with CRUD operations and SQL database desi
 
 ## 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN
-- LeetCode: https://leetcode.com/u/YOUR-USERNAME/
+- LinkedIn: https://www.linkedin.com/in/spriyanshu21/
 - Email: psoni1_be24@thapar.edu
 
 ---
