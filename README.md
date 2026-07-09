@@ -1,31 +1,83 @@
-# Hi there 👋, I'm Priyanshu Soni
-
-💻 **Computer Engineering Student @ Thapar Institute of Engineering and Technology**
-⚡ Passionate about technology, problem-solving, and building impactful projects.
+<h1 align="center">Hi 👋, I'm Priyanshu Soni</h1>
+<h3 align="center">Computer Engineering Student | DSA Enthusiast | Aspiring Software Engineer</h3>
 
 ---
 
-### 🌱 Currently Learning
+## 👨‍💻 About Me
 
-* Data Structures & Algorithms
-* Web Development
-* Operating Systems & Computer Networks
+- 🎓 B.E. Computer Engineering (COE) at Thapar Institute of Engineering & Technology
+- 📚 Strong foundation in Data Structures & Algorithms, DBMS, OOP, Operating Systems, and Computer Networks
+- 💻 Interested in Software Development and Problem Solving
+- 🌱 Currently learning Full Stack Development and improving my DSA skills
+- 🎯 Preparing for Software Engineering internships
 
-### 🔭 Working On
+---
 
-* Academic projects and open-source contributions
-* Improving my coding and software development skills
+## 🛠️ Tech Stack
 
-### 👯 Looking to Collaborate On
+### Languages
+- C
+- C++
+- Python
+- SQL
+- JavaScript
 
-* Open-source projects
-* Web apps and software tools
+### Web Development
+- HTML
+- CSS
+- JavaScript
+- Chart.js
+- LocalStorage
 
-### 📫 Reach Me
+### Database
+- MySQL
 
-* Email: sonipriyanshu999@gmail.com
-* LinkedIn: www.linkedin.com/in/spriyanshu21
+### Tools
+- Git
+- GitHub
+- VS Code
+- MySQL Workbench
 
-### ⚡ Fun Fact
+---
 
-When I’m away from code, I’m into Counter-Strike 2 🎮.
+## 📂 Featured Projects
+
+### 🎉 Campus Event Management Portal
+Responsive portal for managing campus events, registrations, schedules, and announcements.
+
+**Tech:** HTML, CSS, JavaScript, LocalStorage
+
+---
+
+### 💰 Personal Finance Tracker
+Expense tracker with income, expense management, CRUD operations, and spending analytics.
+
+**Tech:** HTML, CSS, JavaScript, Chart.js
+
+---
+
+### 🎓 Student Record Management System
+Application to manage student records with CRUD operations and SQL database design.
+
+**Tech:** HTML, CSS, JavaScript, SQL
+
+---
+
+## 💡 Areas of Interest
+
+- Data Structures & Algorithms
+- Software Engineering
+- Database Systems
+- Web Development
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN
+- LeetCode: https://leetcode.com/u/YOUR-USERNAME/
+- Email: psoni1_be24@thapar.edu
+
+---
+
+⭐ Always learning and building better software.
